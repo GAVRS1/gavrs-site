@@ -1,0 +1,15 @@
+Fluidscape — Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100393
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+First 112 seconds, re-encoded with fades and reduced gain.
+
+Interface Sounds — Kenney (www.kenney.nl), CC0 1.0
+https://github.com/Calinou/kenney-interface-sounds
+https://creativecommons.org/publicdomain/zero/1.0/
+select_003, glass_002 and open_004 converted to mono MP3.
+click_001, click_004 and click_005 filtered and exported as mono WAV.
+
+Sci-Fi Sounds — Kenney, CC0 1.0
+https://kenney.nl/assets/sci-fi-sounds
+https://github.com/Mcamento8/open-game-sfx-index/tree/main/audio/sci-fi-sounds
+orbit.mp3 blends spaceEngineLow_001 with thrusterFire_002, filtered and looped.
