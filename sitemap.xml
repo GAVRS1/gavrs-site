@@ -4,7 +4,16 @@
     <loc>https://gavrs.ru/</loc>
   </url>
   <url>
+    <loc>https://gavrs.ru/projects/arbitrage-terminal/</loc>
+  </url>
+  <url>
+    <loc>https://gavrs.ru/projects/lapa/</loc>
+  </url>
+  <url>
     <loc>https://gavrs.ru/projects/blog-platform/</loc>
+  </url>
+  <url>
+    <loc>https://gavrs.ru/projects/browser-agent/</loc>
   </url>
   <url>
     <loc>https://gavrs.ru/projects/telegram-tic-tac-toe/</loc>
@@ -13,12 +22,18 @@
     <loc>https://gavrs.ru/projects/scripts/</loc>
   </url>
   <url>
-    <loc>https://gavrs.ru/projects/browser-agent/</loc>
+    <loc>https://gavrs.ru/projects/prediction-markets/</loc>
   </url>
   <url>
-    <loc>https://gavrs.ru/projects/arbitrage-terminal/</loc>
+    <loc>https://gavrs.ru/projects/chrome-profiles/</loc>
   </url>
   <url>
-    <loc>https://gavrs.ru/projects/crypto-arbitrage/</loc>
+    <loc>https://gavrs.ru/projects/reddit-stories/</loc>
+  </url>
+  <url>
+    <loc>https://gavrs.ru/projects/somnia/</loc>
+  </url>
+  <url>
+    <loc>https://gavrs.ru/projects/websites/</loc>
   </url>
 </urlset>

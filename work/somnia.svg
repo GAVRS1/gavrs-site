@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="586" viewBox="0 0 1080 586">
+<rect width="1080" height="586" fill="#110f20"/>
+<path fill="#252036" d="M0 0h1080v82H0z"/>
+<g font-family="Consolas,monospace" font-size="37" fill="#f7f4ff">
+<text x="51" y="55" font-size="29" fill="#cec2ea">Somnia / run.py</text>
+<path d="M961 41h28m20-12 24 24m0-24-24 24" stroke="#cec2ea" stroke-width="3"/>
+<text x="64" y="174" fill="#baa2ff">$ python run.py</text>
+<text x="64" y="255">Выберите режим работы:</text>
+<text x="64" y="330"><tspan fill="#7ce7d7">1.</tspan> Запустить свапы</text>
+<text x="64" y="395"><tspan fill="#7ce7d7">2.</tspan> Запустить минт NFT</text>
+<text x="64" y="496">Введите номер (1 или 2):</text>
+<path d="M624 464h19v39h-19z" fill="#bda5ff"/>
+</g></svg>
